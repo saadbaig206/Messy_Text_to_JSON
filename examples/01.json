@@ -1,0 +1,13 @@
+{
+  "job_title": "Backend Engineer",
+  "company": "ACME Systems",
+  "location": "Karachi",
+  "work_mode": "hybrid",
+  "employment_type": "full-time",
+  "compensation": "PKR 180k–220k/month",
+  "skills": [
+    "Python",
+    "SQL"
+  ],
+  "application_contact": "jobs@acme.example"
+}
