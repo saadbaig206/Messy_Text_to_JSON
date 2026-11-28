@@ -1,0 +1,6 @@
+[project]
+name = "messy-text-to-json"
+version = "0.1.0"
+description = "Extract structured job listings from messy text"
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2.10,<3", "python-dotenv>=1,<2"]
