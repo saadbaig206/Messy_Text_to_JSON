@@ -75,7 +75,7 @@ def extract(job_post, prompt, api_key, model):
 
 def main():
     parser = argparse.ArgumentParser(description="Extract JSON from one job post.")
-    parser.add_argument("text", help="Raw job post text")
+    parser.add_argument("text", nargs="?", default="", help="Raw job post text")
     job_post = parser.parse_args().text
 
     # Blank input can be handled immediately, without credentials or an API call.
